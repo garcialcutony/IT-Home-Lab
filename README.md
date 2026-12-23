@@ -1,7 +1,3 @@
-# IT-Home-Lab
-Hands-on IT Lab for networking, Linux, and Troubleshooting practice.
-## Networking Lab
-7-Router Packet Tracer Lab with VLans and Router Rip version 2 and OSPF.
 # IT Home Lab
 
 Hands-on technical projects focused on IT support, networking, Linux, cybersecurity, and troubleshooting.
