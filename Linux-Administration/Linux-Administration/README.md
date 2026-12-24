@@ -16,6 +16,8 @@ Hands-on Linux administration and troubleshooting using personal Kali Linux and 
 - Package management
 - Swap configuration
 - Linux security fundamentals
+- Ubuntu Linux fundamentals
+- Text file editing using Vi
 
 ## Commands Practiced
 
