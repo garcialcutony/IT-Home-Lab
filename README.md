@@ -29,3 +29,25 @@ Designed and configured a simulated campus network consisting of 7 routers, 12 V
 ### Project Results
 
 Practiced static and dynamic routing in separate lab stages and successfully verified end-to-end network connectivity.
+
+## Additional Technical Projects
+
+- [Linux Administration](Linux-Administration/) - Kali Linux, CentOS, Ubuntu fundamentals, Vi editing, permissions, SSH, Apache, and system troubleshooting.
+
+- [Virtualization and Storage](Virtualization-and-Storage/) - Oracle VirtualBox, virtual machines, snapshots, cloning, disk expansion, and swap configuration.
+
+- [Cybersecurity Labs](Cybersecurity-Labs/) - Nmap, Nikto, TShark, Docker, Metasploitable2, and authentication log analysis.
+
+- [Windows IT Support](Windows-IT-Support/) - Command Prompt, PowerShell, Winget, Windows troubleshooting, and Microsoft 365 fundamentals.
+
+- [Local AI Deployment](Local-AI-Deployment/) - Ollama, Qwen models, and offline AI deployment on Windows.
+
+## Professional Development
+
+- Kernelios Cyber Security Academy graduate.
+- Independent networking, Linux, and cybersecurity training.
+- Continuing development in IT support and systems administration.
+
+## Career Objectives
+
+Seeking entry-level IT Support, Help Desk, Service Desk, or Technical Support opportunities while continuing to develop networking and cybersecurity skills.
