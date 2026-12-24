@@ -39,7 +39,7 @@ Hands-on Linux administration and troubleshooting using personal Kali Linux and 
 - Practiced Linux commands through OverTheWire Bandit and Leviathan exercises.
 
 ## Environment
-
+- Ubuntu Linux
 - Kali Linux
 - CentOS Stream
 - Oracle VirtualBox
