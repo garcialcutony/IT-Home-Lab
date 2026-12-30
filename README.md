@@ -30,6 +30,24 @@ Designed and configured a simulated campus network consisting of 7 routers, 12 V
 
 Practiced static and dynamic routing in separate lab stages and successfully verified end-to-end network connectivity.
 
+## Active Directory Home Lab - Windows 11 Domain Client (December 30, 2026)
+
+**Environment:** Windows Server 2025 domain controller (DC1), Windows Server 2012 R2 lab member server (PC1), Windows 11 Pro domain client (PC2), Oracle VirtualBox isolated internal network, Active Directory Domain Services (AD DS), and DNS (`adlab.test`).
+
+### Technologies and Skills
+
+- Configured static IPv4 and domain-controller DNS; verified network connectivity and DNS resolution with `ping` and `nslookup`.
+- Joined the Windows 11 Pro client to the `adlab.test` domain.
+- Signed in as the standard domain user `ADLAB\labuser`; verified identity with `whoami` and the authenticating server (`AD-LAB-DC1`) with `echo %LOGONSERVER%`.
+- Simulated a Tier 1 help-desk password-reset ticket using Active Directory Users and Computers (ADUC) on DC1. Reset the lab user password, enabled **User must change password at next logon**, and confirmed the Windows 11 client prompted for a new password at sign-in.
+- Practiced read-only checks for domain users, groups, and computer membership using Windows Command Prompt.
+
+### Project Results
+
+Verified centralized Windows domain authentication and the password reset workflow in an isolated home lab. Practiced skills relevant to IT support, systems administration, and identity and access management (IAM).
+
+
+
 ## Additional Technical Projects
 
 - [Linux Administration](Linux-Administration/) - Kali Linux, CentOS, Ubuntu fundamentals, Vi editing, permissions, SSH, Apache, and system troubleshooting.
