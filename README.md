@@ -46,6 +46,13 @@ Practiced static and dynamic routing in separate lab stages and successfully ver
 - Created a dedicated lab recovery administrator account, verified its Domain Admins group membership, and confirmed sign-in.
 - Practiced manually unlocking the lab user account through ADUC.
 
+### December 31, 2026 - Group Membership and Kerberos
+
+- Organized lab accounts using departmental Active Directory organizational units (OUs) and security groups.
+- Diagnosed missing domain group membership using the Windows Command Prompt (`net user` and `net group` with `/domain`), added the required membership using CMD, and verified the change on the domain controller.
+- Inspected Kerberos authentication tickets using `klist` on the Windows 11 domain client.
+- Signed out and signed back in to refresh the user session, then used `whoami /groups` to confirm the intended security group was enabled in the user access token.
+
 ### Project Results
 
 Verified centralized Windows domain authentication and the password reset workflow in an isolated home lab. Practiced skills relevant to IT support, systems administration, and identity and access management (IAM).
