@@ -41,6 +41,10 @@ Practiced static and dynamic routing in separate lab stages and successfully ver
 - Signed in as the standard domain user `ADLAB\labuser`; verified identity with `whoami` and the authenticating server (`AD-LAB-DC1`) with `echo %LOGONSERVER%`.
 - Simulated a Tier 1 help-desk password-reset ticket using Active Directory Users and Computers (ADUC) on DC1. Reset the lab user password, enabled **User must change password at next logon**, and confirmed the Windows 11 client prompted for a new password at sign-in.
 - Practiced read-only checks for domain users, groups, and computer membership using Windows Command Prompt.
+- Disabled and re-enabled a lab domain user in ADUC, testing Windows 11 sign-in access while the account was disabled and after access was restored.
+- Configured an account lockout policy with a threshold of three failed sign-in attempts and practiced troubleshooting locked domain accounts.
+- Created a dedicated lab recovery administrator account, verified its Domain Admins group membership, and confirmed sign-in.
+- Practiced manually unlocking the lab user account through ADUC.
 
 ### Project Results
 
